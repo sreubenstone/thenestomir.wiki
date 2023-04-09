@@ -12,7 +12,7 @@ To learn effectively, we must achieve La'Tishvah (to learn with purpose).
 When we learn a new subject, we must not take a myopic view of the topic–
 we must understand how the material applies to all areas of life.
 
-### Appreciate What Nature is Telling Us**
+### Appreciate What Nature is Telling Us
 
 When we learn a new topic, we must try our best to understand why Nature
 designed things to work this way.
