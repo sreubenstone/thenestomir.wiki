@@ -1,4 +1,3 @@
-## The Learning Tenets
 
 > As I walked quietly through The Hidden Forest–a vision came to me, La'Tishvah, we must build to learn.
 
