@@ -17,7 +17,7 @@ we must understand how the material applies to all areas of life.
 When we learn a new topic, we must try our best to understand why Nature
 designed things to work this way.
 
-### Fear Not The Intricate**
+### Fear Not The Intricate
 
 To achieve an elevated learning state, we must approach each topic with a
 mindset of fearlessness.
