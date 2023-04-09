@@ -14,6 +14,7 @@ we must understand how the material applies to all areas of life.
 
 
 **Appreciate What Nature is Telling Us**
+
 When we learn a new topic, we must try our best to understand why Nature
 designed things to work this way.
 
@@ -29,5 +30,5 @@ When learning new material, we must be mindful of the conceptual
 roadblocks preventing us from gaining a higher level of understanding of
 the topic. Then we must address these conceptual roadblocks head on.
 
-— Jakoba Elianu - Learning Priest, Acapella Cathedral, Continent of Nubibus,
-3,434 Sentient Age
+— _Jakoba Elianu - Learning Priest, Acapella Cathedral, Continent of Nubibus,_
+_3,434 Sentient Age_
